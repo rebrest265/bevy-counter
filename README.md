@@ -1,6 +1,6 @@
 # Community KB Article Counter
 
-This application is a data visualization dashboard that tracks and visualizes the number of knowledge base articles posted per author, per month, on a community platform. It fetches data dynamically via the community's `sitemap.xml` file.
+This application is a data visualization dashboard that tracks and visualizes the number of knowledge base articles posted per author, per month, on a community platform. It is designed specifically for communities powered by [Bevy](https://bevy.com/). It fetches data dynamically via the community's `sitemap.xml` file.
 
 ## Features
 - Extracts article metadata directly from the community sitemap.
