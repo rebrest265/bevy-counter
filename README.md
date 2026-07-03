@@ -4,8 +4,11 @@ This application is a data visualization dashboard that tracks and visualizes th
 
 ## Features
 - Extracts article metadata directly from the community sitemap.
+- Deduplicates articles across sitemap entries for accurate counts.
 - Visualizes article counts using an interactive stacked bar chart.
 - Includes data filtering by month and by author.
+- Leaderboard table showing authors ranked by total articles in the selected period.
+- CSV export for the leaderboard data.
 - Lightweight Python architecture built with Streamlit and Plotly.
 
 ## Local Development Setup
